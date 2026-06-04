@@ -1,0 +1,13 @@
+.calendar {
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    padding: 25px;
+
+}
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    color: black;
+    gap: 15px;
+}
